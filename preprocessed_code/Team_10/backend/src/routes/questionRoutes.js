@@ -1,0 +1,10 @@
+import express from 'express';
+import { protect, authorize } from '../middleware/authMiddleware.js';
+import { createQuestion, updateQuestionStatus, getQuestions, clearQuestion ,updateQuestion} from '../controller/questionController.js';
+const router = express.Router();
+router.get('/', protect, getQuestions);
+router.post('/', protect, createQuestion);
+router.patch('/:id/status', protect, authorize('teacher'), updateQuestionStatus);
+router.delete('/:id', protect, authorize('teacher'), clearQuestion);
+router.patch('/:id', protect, authorize('teacher'), updateQuestion);
+export default router;

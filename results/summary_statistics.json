@@ -1,0 +1,22 @@
+{
+  "total_projects": 18,
+  "total_files": 700,
+  "total_folders": 246,
+  "total_loc": 244042,
+  "total_react_components": 114,
+  "total_express_routes": 295,
+  "total_mongoose_models": 56,
+  "file_types": {
+    "js": 389,
+    "jsx": 180,
+    "json": 79,
+    "css": 52
+  },
+  "averages": {
+    "files_per_project": 38.888888888888886,
+    "loc_per_project": 13557.888888888889,
+    "components_per_project": 6.333333333333333,
+    "routes_per_project": 16.38888888888889,
+    "models_per_project": 3.111111111111111
+  }
+}

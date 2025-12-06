@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const authController = require('../controllers/auth.controller');
+const { authenticate } = authController;
+router.get('/student/batch-options', authController.getBatchOptions);
+router.get('/student/branch-options', authController.getBranchOptions);
+router.post('/student/register', authController.registerStudent);
+router.post('/student/login', authController.loginStudent);
+router.post('/teacher/register', authController.registerTeacher);
+router.post('/teacher/login', authController.loginTeacher);
+router.post('/logout', authController.logout);
+module.exports = router;

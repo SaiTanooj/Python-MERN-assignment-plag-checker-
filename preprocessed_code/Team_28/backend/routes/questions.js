@@ -1,0 +1,10 @@
+const express = require('express');
+const { createQuestion, getQuestions, getQuestionsForClass, updateQuestionStatus, clearQuestions } = require('../controllers/questionController');
+const auth = require('../middleware/auth');
+const router = express.Router();
+router.post('/post', createQuestion);
+router.get('/class/:classId', getQuestions);
+router.get('/for-class/:classId', auth, getQuestionsForClass);
+router.patch('/:questionId/status', auth, updateQuestionStatus);
+router.delete('/class/:classId/clear', auth, clearQuestions);
+module.exports = router;

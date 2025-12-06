@@ -1,0 +1,28 @@
+.filter-panel {
+display: flex;
+align-items: center;
+gap: 1rem;
+}
+.filter-group {
+display: flex;
+align-items: center;
+gap: 0.5rem;
+}
+.filter-group label {
+font-size: 0.9rem;
+color: #666;
+font-weight: 500;
+}
+.filter-select {
+padding: 0.5rem;
+border: 1px solid #ddd;
+border-radius: 4px;
+background: white;
+font-size: 0.9rem;
+cursor: pointer;
+min-width: 150px;
+}
+.filter-select:focus {
+outline: none;
+border-color: #667eea;
+}
